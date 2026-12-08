@@ -8,6 +8,12 @@
 Changes
 =======
 
+Version v6.1.1 (released 2026-12-08)
+
+- build: bump min required Python to 3.11
+- fix: set filename for inline files
+- tests: enable CI on maint and feature branches
+
 Version v6.1.0 (released 2026-10-12)
 
 - feat: add cli to create S3 buckets and cert bundle config
